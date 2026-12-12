@@ -79,8 +79,8 @@
 
 /* Avatar */
 .avatar {
-	width: 8rem;             /* 128px */
-	height: 8rem;
+	min-width: 8rem;             /* 128px */
+	min-height: 8rem;
 	border-radius: 50%;
 	object-fit: cover;
 	background-position: center;
@@ -399,4 +399,12 @@ h1, h2, h3, h4, h5, h6 {
   font-family: "Lato", sans-serif;
   font-weight: 700;
   line-height: 1.2;
+}
+
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+  background-position: center;
 }
